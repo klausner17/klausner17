@@ -11,8 +11,9 @@
 
 Desenvolvedor apaixonado por tecnologia, com experiência em backend, sistemas distribuídos e desenvolvimento web. Gosto de explorar novas linguagens, resolver problemas e construir coisas que funcionam de verdade.
 
-- 🔭 Sempre aprendendo algo novo
-- 🌱 Atualmente explorando arquiteturas de microsserviços e observabilidade
+- 💼 Atualmente trabalhando na **[Alice](https://alice.com.br)** — plano de saúde inteligente
+- 🚀 Ex-**[iFood](https://ifood.com.br)** — um dos maiores apps de delivery da América Latina
+- 🌱 Explorando arquiteturas de microsserviços e observabilidade
 - 💬 Me pergunte sobre **Kotlin**, **TypeScript**, **Java** ou **backend em geral**
 - 📫 Como me encontrar: **klausner17@gmail.com**
 
